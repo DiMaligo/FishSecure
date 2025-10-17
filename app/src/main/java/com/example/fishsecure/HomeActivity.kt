@@ -53,7 +53,7 @@ class HomeActivity : Activity(), HomeContract.View {
         bottomNavigation.setOnItemSelectedListener { item ->
             when (item.itemId) {
                 R.id.nav_home -> { true }
-                R.id.nav_parameters -> { navigateTo(ParametersActivity::class.java); true }
+                R.id.nav_aquarium -> { navigateTo(ParametersActivity::class.java); true }
                 R.id.nav_notifications -> { navigateTo(NotificationActivity::class.java); true }
                 R.id.nav_settings -> { navigateTo(SettingsActivity::class.java); true }
                 else -> false

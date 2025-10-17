@@ -61,7 +61,7 @@
     <View
         android:layout_width="match_parent"
         android:layout_height="1dp"
-        android:background="@color/gray_500" />
+        android:background="#E0E0E0" />
 
     <!-- Settings Content -->
     <ScrollView
@@ -73,21 +73,24 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:padding="16dp">
+            android:orientation="vertical">
 
             <!-- Account Section -->
             <TextView
-                android:layout_width="wrap_content"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="ACCOUNT"
-                android:textColor="@color/gray_500"
-                android:textSize="12sp"
+                android:textColor="#000000"
+                android:textSize="14sp"
                 android:textStyle="bold"
-                android:layout_marginBottom="12dp"
-                android:layout_marginTop="8dp" />
+                android:paddingTop="16dp"
+                android:paddingBottom="16dp"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:gravity="center"
+                android:background="@color/white" />
 
-            <!-- Edit Profile -->
+            <!-- Profile -->
             <LinearLayout
                 android:id="@+id/layoutEditProfile"
                 android:layout_width="match_parent"
@@ -97,20 +100,19 @@
                 android:background="?attr/selectableItemBackground"
                 android:clickable="true"
                 android:focusable="true"
-                android:gravity="center_vertical"
-                android:layout_marginBottom="8dp">
+                android:gravity="center_vertical">
 
                 <ImageView
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
-                    android:src="@drawable/edit"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:src="@drawable/profile"
                     android:layout_marginEnd="16dp" />
 
                 <TextView
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="Edit Profile"
+                    android:text="Profile"
                     android:textColor="@color/black"
                     android:textSize="16sp" />
 
@@ -118,21 +120,25 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text=">"
-                    android:textColor="@color/gray_500"
-                    android:textSize="18sp" />
+                    android:textColor="#666666"
+                    android:textSize="20sp" />
 
             </LinearLayout>
 
             <!-- Safety Section -->
             <TextView
-                android:layout_width="wrap_content"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="SAFETY"
-                android:textColor="@color/gray_500"
-                android:textSize="12sp"
+                android:textColor="#000000"
+                android:textSize="14sp"
                 android:textStyle="bold"
-                android:layout_marginTop="24dp"
-                android:layout_marginBottom="12dp" />
+                android:paddingTop="16dp"
+                android:paddingBottom="16dp"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:gravity="center"
+                android:background="@color/white" />
 
             <!-- Terms and Condition -->
             <LinearLayout
@@ -141,11 +147,10 @@
                 android:layout_height="wrap_content"
                 android:orientation="horizontal"
                 android:padding="16dp"
-                android:background="?attr/selectableItemBackground"
+                android:background="#D9D9D9"
                 android:clickable="true"
                 android:focusable="true"
-                android:gravity="center_vertical"
-                android:layout_marginBottom="8dp">
+                android:gravity="center_vertical">
 
                 <ImageView
                     android:layout_width="24dp"
@@ -165,8 +170,8 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text=">"
-                    android:textColor="@color/gray_500"
-                    android:textSize="18sp" />
+                    android:textColor="#666666"
+                    android:textSize="20sp" />
 
             </LinearLayout>
 
@@ -177,11 +182,10 @@
                 android:layout_height="wrap_content"
                 android:orientation="horizontal"
                 android:padding="16dp"
-                android:background="?attr/selectableItemBackground"
+                android:background="#D9D9D9"
                 android:clickable="true"
                 android:focusable="true"
-                android:gravity="center_vertical"
-                android:layout_marginBottom="8dp">
+                android:gravity="center_vertical">
 
                 <ImageView
                     android:layout_width="24dp"
@@ -201,21 +205,25 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text=">"
-                    android:textColor="@color/gray_500"
-                    android:textSize="18sp" />
+                    android:textColor="#666666"
+                    android:textSize="20sp" />
 
             </LinearLayout>
 
             <!-- Others Section -->
             <TextView
-                android:layout_width="wrap_content"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="OTHERS"
-                android:textColor="@color/gray_500"
+                android:textColor="#000000"
                 android:textSize="12sp"
                 android:textStyle="bold"
-                android:layout_marginTop="24dp"
-                android:layout_marginBottom="12dp" />
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:gravity="center"
+                android:background="@color/white" />
 
             <!-- Logout -->
             <LinearLayout
@@ -224,28 +232,31 @@
                 android:layout_height="wrap_content"
                 android:orientation="horizontal"
                 android:padding="16dp"
-                android:background="?attr/selectableItemBackground"
+                android:background="#D9D9D9"
                 android:clickable="true"
                 android:focusable="true"
-                android:gravity="center_vertical"
-                android:layout_marginBottom="8dp">
+                android:gravity="center_vertical">
 
                 <ImageView
                     android:layout_width="24dp"
                     android:layout_height="24dp"
                     android:src="@drawable/logout"
-                    android:layout_marginEnd="16dp"
-                    android:tint="@color/red" />
+                    android:layout_marginEnd="16dp" />
 
                 <TextView
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:text="Logout"
-                    android:textColor="@android:color/holo_red_dark"
-                    android:textSize="16sp"
-                    android:fontFamily="sans-serif-medium" />
+                    android:textColor="@color/black"
+                    android:textSize="16sp" />
 
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=">"
+                    android:textColor="#666666"
+                    android:textSize="20sp" />
 
             </LinearLayout>
 
@@ -258,12 +269,11 @@
         android:id="@+id/bottomNavigation"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_alignParentBottom="true"
-        android:background="#3F1C91"
-        app:menu="@menu/bottom_nav_menu"
+        android:background="@color/colorPrimary"
+        android:padding="3dp"
         app:labelVisibilityMode="labeled"
-        app:itemIconTint="@color/nav_item_selector"
-        app:itemTextColor="@color/nav_item_selector" />
-
+        app:itemIconTint="@color/white"
+        app:itemTextColor="@color/white"
+        app:menu="@menu/bottom_nav_menu" />
 
 </LinearLayout>

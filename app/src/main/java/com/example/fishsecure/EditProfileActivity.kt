@@ -26,8 +26,8 @@ class EditProfileActivity : AppCompatActivity(), EditProfileContract.View {
         firstNameField = findViewById(R.id.editFirstName)
         lastNameField = findViewById(R.id.editLastName)
         emailField = findViewById(R.id.editEmail)
-        saveBtn = findViewById(R.id.save_button)
-        bottomNavigation = findViewById(R.id.bottomNavigation)
+        saveBtn = findViewById(R.id.btnUpdate)
+
 
         presenter = EditProfilePresenter(this)
 
@@ -50,7 +50,7 @@ class EditProfileActivity : AppCompatActivity(), EditProfileContract.View {
         bottomNavigation.setOnItemSelectedListener { item ->
             when (item.itemId) {
                 R.id.nav_home -> { navigateTo(HomeActivity::class.java); true }
-                R.id.nav_parameters -> { /* TODO */ true }
+                R.id.nav_aquarium -> { /* TODO */ true }
                 R.id.nav_notifications -> { navigateTo(NotificationActivity::class.java); true }
                 R.id.nav_settings -> { navigateTo(SettingsActivity::class.java); true }
                 else -> false

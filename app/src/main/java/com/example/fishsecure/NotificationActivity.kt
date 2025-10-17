@@ -43,7 +43,7 @@ class NotificationActivity : Activity(), NotificationContract.View {
                     finish()
                     true
                 }
-                R.id.nav_parameters -> {
+                R.id.nav_aquarium -> {
                     startActivity(Intent(this, ParametersActivity::class.java))
                     finish()
                     true

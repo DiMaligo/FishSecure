@@ -19,4 +19,5 @@
     <color name="gray_900">#212121</color>
     <color name="black">#000000</color>
     <color name="red">#E53935</color>
+    <color name="colorPrimary">#3F51B5</color>
 </resources>

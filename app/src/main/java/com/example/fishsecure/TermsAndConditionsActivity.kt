@@ -32,7 +32,7 @@ class TermsAndConditionsActivity : AppCompatActivity() {
                     navigateTo(HomeActivity::class.java)
                     true
                 }
-                R.id.nav_parameters -> {
+                R.id.nav_aquarium -> {
                     // TODO: Replace with ParametersActivity when available
                     true
                 }

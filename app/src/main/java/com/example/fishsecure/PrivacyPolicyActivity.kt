@@ -32,7 +32,7 @@ class PrivacyPolicyActivity : AppCompatActivity() {
                     navigateTo(HomeActivity::class.java)
                     true
                 }
-                R.id.nav_parameters -> {
+                R.id.nav_aquarium -> {
                     // Replace with your ParametersActivity later
                     // navigateTo(ParametersActivity::class.java)
                     true

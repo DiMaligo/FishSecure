@@ -1,121 +1,245 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/backg">
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <!-- Header Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/white"
+        android:padding="16dp"
+        android:gravity="center_vertical"
+        android:elevation="2dp">
+
+        <!-- Back Arrow -->
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/backbutton"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:padding="4dp"
+            android:contentDescription="Back"
+            app:tint="@color/black" />
+
+        <!-- Logo and Title -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginStart="16dp">
+
+            <ImageView
+                android:layout_width="240dp"
+                android:layout_height="82dp"
+                android:src="@drawable/logohm"
+                android:scaleType="centerInside" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="EDIT PROFILE"
+                android:textColor="@color/black"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E0E0E0" />
 
     <ScrollView
-        android:id="@+id/scrollView"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:layout_above="@id/bottomNavigation"
+        android:layout_height="0dp"
+        android:layout_weight="1"
         android:fillViewport="true">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:gravity="center"
+            android:gravity="center_horizontal"
             android:padding="24dp">
 
-            <!-- 🖼️ Logo -->
-            <ImageView
-                android:id="@+id/logo"
-                android:layout_width="200dp"
-                android:layout_height="100dp"
-                android:src="@drawable/logoo"
-                android:layout_marginTop="16dp"
-                android:contentDescription="Logo" />
-
-            <!-- Title -->
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="EDIT PROFILE"
-                android:textSize="18sp"
-                android:textStyle="bold"
-                android:layout_marginTop="24dp"
-                android:textColor="@android:color/black" />
-
-            <!-- Profile Image -->
-            <ImageView
-                android:id="@+id/profileImage"
+            <!-- Profile Image with Edit Icon -->
+            <RelativeLayout
                 android:layout_width="120dp"
                 android:layout_height="120dp"
-                android:src="@drawable/profile"
-                android:layout_marginTop="20dp"
-                android:background="@drawable/circle_background"
-                android:scaleType="centerCrop"
-                android:contentDescription="Profile Picture" />
+                android:layout_marginTop="20dp">
 
-            <TextView
-                android:id="@+id/changePhoto"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Change Photo"
-                android:textSize="14sp"
-                android:layout_marginTop="8dp"
-                android:textColor="@color/primaryColor"
-                android:fontFamily="sans-serif-medium" />
+                <ImageView
+                    android:id="@+id/profileImage"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:src="@drawable/profile"
+                    android:background="@drawable/circle_background"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Profile Picture" />
 
-            <!-- First Name -->
-            <EditText
-                android:id="@+id/editFirstName"
+                <ImageView
+                    android:id="@+id/editProfileIcon"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:src="@drawable/edit"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentBottom="true"
+                    android:background="@drawable/circle_background"
+                    android:padding="6dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:contentDescription="Edit Photo" />
+
+            </RelativeLayout>
+
+            <!-- First Name with Edit Icon -->
+            <RelativeLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:hint="First Name"
-                android:textColorHint="@color/black"
-                android:layout_marginTop="20dp"
-                android:padding="12dp"
-                android:background="@drawable/edittext_bg" />
+                android:layout_marginTop="24dp">
 
-            <!-- Last Name -->
-            <EditText
-                android:id="@+id/editLastName"
+                <EditText
+                    android:id="@+id/editFirstName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="First Name"
+                    android:textColorHint="#999999"
+                    android:textColor="@color/black"
+                    android:padding="16dp"
+                    android:paddingEnd="48dp"
+                    android:background="@drawable/edittext_bg"
+                    android:inputType="textPersonName" />
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/edit"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="16dp"
+                    app:tint="#666666"
+                    android:contentDescription="Edit" />
+
+            </RelativeLayout>
+
+            <!-- Last Name with Edit Icon -->
+            <RelativeLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:hint="Last Name"
-                android:textColorHint="@color/black"
-                android:layout_marginTop="12dp"
-                android:padding="12dp"
-                android:background="@drawable/edittext_bg" />
+                android:layout_marginTop="12dp">
 
-            <!-- Email -->
-            <EditText
-                android:id="@+id/editEmail"
+                <EditText
+                    android:id="@+id/editLastName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Last Name"
+                    android:textColorHint="#999999"
+                    android:textColor="@color/black"
+                    android:padding="16dp"
+                    android:paddingEnd="48dp"
+                    android:background="@drawable/edittext_bg"
+                    android:inputType="textPersonName" />
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/edit"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="16dp"
+                    app:tint="#666666"
+                    android:contentDescription="Edit" />
+
+            </RelativeLayout>
+
+            <!-- Username with Edit Icon -->
+            <RelativeLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:hint="Email"
-                android:inputType="textEmailAddress"
-                android:textColorHint="@color/black"
-                android:layout_marginTop="12dp"
-                android:padding="12dp"
-                android:background="@drawable/edittext_bg" />
+                android:layout_marginTop="12dp">
 
-            <!-- Save Button -->
+                <EditText
+                    android:id="@+id/editUsername"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Username"
+                    android:textColorHint="#999999"
+                    android:textColor="@color/black"
+                    android:padding="16dp"
+                    android:paddingEnd="48dp"
+                    android:background="@drawable/edittext_bg"
+                    android:inputType="text" />
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/edit"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="16dp"
+                    app:tint="#666666"
+                    android:contentDescription="Edit" />
+
+            </RelativeLayout>
+
+            <!-- Email Address with Edit Icon -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp">
+
+                <EditText
+                    android:id="@+id/editEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Email Address"
+                    android:textColorHint="#999999"
+                    android:textColor="@color/black"
+                    android:padding="16dp"
+                    android:paddingEnd="48dp"
+                    android:background="@drawable/edittext_bg"
+                    android:inputType="textEmailAddress" />
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/edit"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="16dp"
+                    app:tint="#666666"
+                    android:contentDescription="Edit" />
+
+            </RelativeLayout>
+
+            <!-- Update Button -->
             <Button
-                android:id="@+id/save_button"
+                android:id="@+id/btnUpdate"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="SAVE CHANGES"
+                android:text="UPDATE"
                 android:textColor="@android:color/white"
                 android:background="@drawable/blue_rounded_button"
-                android:layout_marginTop="24dp" />
+                android:layout_marginTop="32dp"
+                android:padding="14dp"
+                android:textStyle="bold"
+                android:textSize="16sp" />
 
         </LinearLayout>
     </ScrollView>
 
-    <!-- ✅ Fixed Bottom Navigation -->
-    <com.google.android.material.bottomnavigation.BottomNavigationView
-        android:id="@+id/bottomNavigation"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_alignParentBottom="true"
-        android:background="#3F1C91"
-        app:menu="@menu/bottom_nav_menu"
-        app:labelVisibilityMode="labeled"
-        app:itemIconTint="@color/nav_item_selector"
-        app:itemTextColor="@color/nav_item_selector" />
-
-</RelativeLayout>
+</LinearLayout>

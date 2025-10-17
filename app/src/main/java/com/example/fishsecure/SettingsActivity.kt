@@ -63,8 +63,8 @@ class SettingsActivity : Activity(), SettingsContract.View {
                     finish()
                     true
                 }
-                R.id.nav_parameters -> {
-                    // TODO: Navigate to parameters activity when created
+                R.id.nav_aquarium -> {
+                    // TODO: Navigate to aquarium activity when created
                     true
                 }
                 R.id.nav_notifications -> {
@@ -93,7 +93,6 @@ class SettingsActivity : Activity(), SettingsContract.View {
         val intent = Intent(this, LogoutActivity::class.java)
         startActivity(intent)
     }
-
 
     override fun navigateToLogin() {
         val intent = Intent(this, LoginActivity::class.java)
